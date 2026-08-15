@@ -123,7 +123,7 @@ Through my GitHub, I aim to:
 ## Connect With Me
 
 - LinkedIn: [linkedin.com/in/srinaths-](https://www.linkedin.com/in/srinaths-)
-- GitHub: [github.com/Codingsrinath](https://github.com/Srinath-26)
+- GitHub: [github.com/Srinath-26](https://github.com/Srinath-26)
 - Email: srinathsuresh26@gmail.com
 
 ---
